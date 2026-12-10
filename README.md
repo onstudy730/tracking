@@ -1,6 +1,29 @@
 # SUPNUM Exam Platform
 
-## Phase 1 local setup
+## Hosted app
+
+Open the [SUPNUM Exam Platform](https://tracking-zeta-lovat.vercel.app/login). The TypeScript frontend is hosted on Vercel. Supabase provides Postgres, Auth, and the `exam-api` Edge Function; production does not use the Spring or MySQL containers.
+
+The web app uses usernames. Supabase Auth verifies passwords, while the Edge Function checks application roles and which exam records a user can access. Existing account and exam UUIDs were preserved in the move. The original demo accounts are disabled on the hosted app.
+
+### Deploy changes
+
+Link the repository to the intended Supabase project before deploying. Review pending migrations before applying them to a hosted database.
+
+```sh
+supabase migration list --remote
+supabase migration up --remote
+supabase functions deploy exam-api --use-api
+vercel deploy frontend --prod --scope brahim-3088 --project tracking
+```
+
+The web client uses same-origin `/api` requests. `frontend/vercel.json` routes them to the hosted Edge Function; update that destination when deploying to a different Supabase project. The function verifies protected requests internally so the public sign-in and registration routes can accept unauthenticated requests. Do not expose the private `exam_platform` schema through the Supabase Data API.
+
+Production deploys currently use the Vercel CLI. To enable deploys on GitHub pushes, connect the GitHub login in Vercel and import the repository with `frontend` as the root directory.
+
+`scripts/migrate-mysql-to-supabase.py` is the one-time importer for the former Docker database. Without arguments it validates the source and prints counts. `--apply-to <project-ref>` imports into an empty app schema and refuses to overwrite an existing import.
+
+## Legacy Docker setup
 
 The frontend and API share the browser origin. MySQL and the API are available to the other Compose services on the internal network.
 

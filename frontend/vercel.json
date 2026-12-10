@@ -1,0 +1,21 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://mualstswhffdhndyydhi.supabase.co/functions/v1/exam-api/api/:path*"
+    },
+    { "source": "/", "destination": "/index.html" },
+    { "source": "/login", "destination": "/index.html" },
+    { "source": "/register", "destination": "/index.html" },
+    { "source": "/change-password", "destination": "/index.html" },
+    { "source": "/session-expired", "destination": "/index.html" },
+    { "source": "/student/:path*", "destination": "/index.html" },
+    { "source": "/teacher/:path*", "destination": "/index.html" },
+    { "source": "/admin/:path*", "destination": "/index.html" }
+  ]
+}

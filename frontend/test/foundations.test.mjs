@@ -53,6 +53,12 @@ test("global client handler receives expiry and closed-session errors", async ()
   assert.deepEqual(failures, ["SESSION_EXPIRED", "SESSION_ENDED"]);
 });
 
+test("client accepts successful mutations that return no body", async () => {
+  const api = new ApiClient(() => "access-token", () => assert.fail("Unexpected API error"),
+    async () => new Response(null, { status: 204 }));
+  assert.equal(await api.request("/api/teacher/exams/example", "DELETE"), undefined);
+});
+
 test("auth state caches identity and remembers protected return routes", async () => {
   const values = new Map();
   const state = new AuthState({

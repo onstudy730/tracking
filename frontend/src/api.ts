@@ -59,6 +59,7 @@ export class ApiClient {
     } catch {
       throw new ApiError(0, "NETWORK_ERROR", "Could not connect. Check your connection and try again.");
     }
+    if (response.status === 204) return undefined as T;
     const payload = await response.json().catch(() => null);
     if (response.ok && payload !== null) return payload as T;
 

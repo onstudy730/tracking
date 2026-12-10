@@ -201,6 +201,10 @@ async function start(): Promise<void> {
     showNotice("Please sign in again", "Your session expired. Sign in to return to your workspace.", "Sign in", "/login", "Session expired");
     return;
   }
+  if (path === "/") {
+    window.location.replace("/login");
+    return;
+  }
   if (path === "/login" || path === "/register") {
     showAuth();
     enterPaper(auth);
