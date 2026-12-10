@@ -1,0 +1,9 @@
+*
+!pom.xml
+!src/
+!src/**
+!design/
+!design/path-2-paper.html
+!frontend/
+!frontend/vendor/
+!frontend/vendor/**

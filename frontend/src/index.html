@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sign in to the SUPNUM Exam Platform.">
+  <title>SUPNUM Exam Platform</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Source+Serif+4:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script defer src="/assets/lucide.min.js"></script>
+  <script defer src="/assets/motion.min.js"></script>
+  <script type="module" src="/assets/main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div id="auth" class="auth-shell">
+    <aside class="brand-panel">
+      <p class="brand"><i data-icon="Feather" aria-hidden="true"></i> SUPNUM</p>
+      <div class="brand-copy paper-reveal">
+        <p class="tagline">Examination<br>Office</p>
+        <p>Coding assessments and capture-the-flag labs for SUPNUM students and teachers.</p>
+        <ul class="folio-list">
+          <li><i data-icon="Clock" aria-hidden="true"></i> Server-timed sessions</li>
+          <li><i data-icon="Flag" aria-hidden="true"></i> Coding and CTF formats</li>
+          <li><i data-icon="Save" aria-hidden="true"></i> Drafts saved as you work</li>
+        </ul>
+      </div>
+      <p class="folio-footer">SUPNUM Exam Platform · Secure account access</p>
+    </aside>
+    <main class="auth-main" id="main" tabindex="-1">
+      <div class="auth-content paper-reveal">
+        <section id="auth-forms" hidden>
+          <nav class="auth-links" aria-label="Account access">
+            <a href="/login">Sign in</a>
+            <a href="/register">Create student account</a>
+          </nav>
+          <form id="sign-in" novalidate hidden>
+            <p class="paper-label"><i data-icon="KeyRound" aria-hidden="true"></i> Account sign-in</p>
+            <h1>Present your credentials</h1>
+            <p class="auth-intro">Sign in with your SUPNUM username.</p>
+            <div class="alert" data-form-error role="alert" hidden></div>
+            <div class="field">
+              <label for="login-username">Username</label>
+              <div class="paper-field"><i data-icon="User" aria-hidden="true"></i><input id="login-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" required aria-describedby="login-username-error"></div>
+              <p class="field-error" id="login-username-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="login-password">Password</label>
+              <div class="paper-field"><i data-icon="Lock" aria-hidden="true"></i><input id="login-password" name="password" type="password" autocomplete="current-password" required aria-describedby="login-password-error"></div>
+              <p class="field-error" id="login-password-error" role="alert" hidden></p>
+            </div>
+            <label class="password-toggle"><input type="checkbox" data-toggle-password aria-controls="login-password"> Show password</label>
+            <button type="submit" class="button primary"><span data-submit-label>Sign in</span><i data-icon="ArrowRight" aria-hidden="true"></i></button>
+            <p class="helper">Administrators create teacher and administrator accounts. Public sign-up is for students.</p>
+            <a class="auth-mobile-link" href="/register">Create student account</a>
+          </form>
+          <form id="register" novalidate hidden>
+            <h1>Create your account</h1>
+            <p class="auth-intro">Use your real name so teachers can find your work.</p>
+            <div class="alert" data-form-error role="alert" hidden></div>
+            <div class="field">
+              <label for="register-fullName">Full name</label>
+              <input id="register-fullName" name="fullName" autocomplete="name" minlength="2" maxlength="100" required aria-describedby="register-fullName-error">
+              <p class="field-error" id="register-fullName-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="register-username">Username</label>
+              <input id="register-username" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" minlength="3" maxlength="32" required aria-describedby="username-hint register-username-error">
+              <p class="helper" id="username-hint">3 to 32 lowercase letters, digits, dots, or underscores.</p>
+              <p class="field-error" id="register-username-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="register-password">Password</label>
+              <input id="register-password" name="password" type="password" autocomplete="new-password" required aria-describedby="password-rules register-password-error">
+              <p class="field-error" id="register-password-error" role="alert" hidden></p>
+            </div>
+            <div class="field">
+              <label for="register-confirmPassword">Confirm password</label>
+              <input id="register-confirmPassword" name="confirmPassword" type="password" autocomplete="new-password" required aria-describedby="password-rules register-confirmPassword-error">
+              <p class="field-error" id="register-confirmPassword-error" role="alert" hidden></p>
+            </div>
+            <ul id="password-rules" class="password-rules" aria-label="Password rules">
+              <li data-rule="length">At least 8 characters <span>Not met</span></li>
+              <li data-rule="number">At least one number <span>Not met</span></li>
+              <li data-rule="match">Passwords match <span>Not met</span></li>
+            </ul>
+            <button type="submit" class="button primary">Create student account</button>
+            <p class="helper">This form creates a student account.</p>
+            <a class="auth-mobile-link" href="/login">Sign in</a>
+          </form>
+        </section>
+        <form id="change-password" novalidate hidden>
+          <h1>Choose a new password</h1>
+          <p class="auth-intro">Replace your temporary password to continue.</p>
+          <div class="alert" data-form-error role="alert" hidden></div>
+          <div class="field">
+            <label for="new-password">New password</label>
+            <input id="new-password" name="password" type="password" autocomplete="new-password" aria-describedby="new-password-hint new-password-error" required>
+            <p class="helper" id="new-password-hint">Use at least 8 characters and one number.</p>
+            <p class="field-error" id="new-password-error" role="alert" hidden></p>
+          </div>
+          <div class="field">
+            <label for="new-password-confirm">Confirm password</label>
+            <input id="new-password-confirm" name="confirmPassword" type="password" autocomplete="new-password" aria-describedby="new-password-confirm-error" required>
+            <p class="field-error" id="new-password-confirm-error" role="alert" hidden></p>
+          </div>
+          <button type="submit" class="button primary">Set password and continue</button>
+        </form>
+        <section id="notice" hidden>
+          <span class="notice-marker" hidden></span>
+          <h1></h1>
+          <p></p>
+          <a class="button primary" href="/login">Sign in</a>
+        </section>
+        <noscript>Enable JavaScript to sign in or create an account.</noscript>
+      </div>
+    </main>
+  </div>
+  <div id="workspace" hidden>
+    <header class="workspace-header">
+      <a class="workspace-brand" href="/login"><i data-icon="Feather" aria-hidden="true"></i> <span id="workspace-brand-name">SUPNUM</span></a>
+      <nav aria-label="Workspace"></nav>
+      <div class="workspace-account">
+        <span class="workspace-initials" id="user-initials" aria-hidden="true"></span>
+        <div><div id="user-name"></div><small id="user-role" hidden></small></div>
+        <button id="sign-out" class="button neutral" type="button">Sign out</button>
+      </div>
+    </header>
+    <main id="workspace-main" class="workspace-main" tabindex="-1">
+      <h1></h1>
+      <p></p>
+      <div class="alert" id="exam-ended" role="status" hidden>Time is up. This session is closed.</div>
+      <table class="workspace-examples">
+        <caption></caption>
+        <thead></thead>
+        <tbody></tbody>
+      </table>
+    </main>
+  </div>
+</body>
+</html>

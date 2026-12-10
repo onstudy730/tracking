@@ -1,0 +1,382 @@
+<div class="proto paperx" id="p2" data-proto>
+  <div class="proto-top">
+    <div>
+      <p class="proto-kicker">Path 2 · Paper Exam</p>
+      <h2 class="proto-name">Paper &amp; Ink</h2>
+      <p class="proto-desc">An editorial exam sheet: ivory paper, ink rules, serif headings, and a red stamp for what matters now.</p>
+    </div>
+    <div class="screen-tabs" role="tablist" aria-label="Screens">
+      <span class="tab-ink" aria-hidden="true"></span>
+      <button role="tab" aria-selected="true" data-screen="signin"><i data-lucide="key-round" aria-hidden="true"></i>Sign in</button>
+      <button role="tab" aria-selected="false" data-screen="student"><i data-lucide="file-text" aria-hidden="true"></i>My exams</button>
+      <button role="tab" aria-selected="false" data-screen="workspace"><i data-lucide="code" aria-hidden="true"></i>Exam workspace</button>
+      <button role="tab" aria-selected="false" data-screen="teacher"><i data-lucide="layout-dashboard" aria-hidden="true"></i>Teacher dashboard</button>
+    </div>
+  </div>
+
+  <div class="screen" data-screen-panel="signin">
+    <div class="sheet-auth">
+      <aside class="folio">
+        <p class="seal"><i data-lucide="feather" aria-hidden="true"></i> SUPNUM</p>
+        <div>
+          <h3>Examination<br>Office</h3>
+          <p class="lede">A calm place for timed coding papers and capture-the-flag practicals.</p>
+          <div class="rule reveal"></div>
+          <ul class="folio-list">
+            <li><i data-lucide="clock" aria-hidden="true"></i>Server-timed sessions</li>
+            <li><i data-lucide="flag" aria-hidden="true"></i>Coding and CTF formats</li>
+            <li><i data-lucide="save" aria-hidden="true"></i>Drafts saved as you work</li>
+          </ul>
+        </div>
+        <p class="small">Session 2025–2026 · Secure candidate access</p>
+      </aside>
+      <main class="entry">
+        <p class="eyebrow"><i data-lucide="key-round" aria-hidden="true"></i>Candidate sign-in</p>
+        <h3>Present your credentials</h3>
+        <label>Username
+          <span class="field"><i data-lucide="user" aria-hidden="true"></i><input value="demo.student" autocomplete="username"></span>
+        </label>
+        <label>Password
+          <span class="field"><i data-lucide="lock" aria-hidden="true"></i><input type="password" value="Demo1234" autocomplete="current-password"></span>
+        </label>
+        <button class="primary"><span>Enter examination room</span><i data-lucide="arrow-right" aria-hidden="true"></i></button>
+        <p class="small note">Student registration is public. Staff accounts are issued by administration.</p>
+      </main>
+    </div>
+  </div>
+
+  <div class="screen" data-screen-panel="student" hidden>
+    <div class="paper-app">
+      <header class="mast">
+        <div><p class="seal"><i data-lucide="feather" aria-hidden="true"></i> SUPNUM</p><p class="small">Candidate record / Demo Student</p></div>
+        <nav class="nav">
+          <a class="active" href="#" data-go="student"><i data-lucide="file-text" aria-hidden="true"></i>My exams</a>
+          <a href="#" data-go="workspace"><i data-lucide="code" aria-hidden="true"></i>Workspace</a>
+          <a href="#" data-go="teacher"><i data-lucide="users" aria-hidden="true"></i>Teacher view</a>
+        </nav>
+      </header>
+      <main class="page">
+        <div class="page-head reveal">
+          <div><p class="eyebrow">Assigned papers</p><h3>My examinations</h3></div>
+          <p class="stamp hero">1 in progress</p>
+        </div>
+        <article class="notice reveal">
+          <span class="notice-icon"><i data-lucide="play" aria-hidden="true"></i></span>
+          <div class="notice-copy"><p class="eyebrow">Resume required</p><h4>Java fundamentals</h4><p class="small"><i data-lucide="clock" class="inline-ic" aria-hidden="true"></i>Question 2 of 3 saved. 38 minutes 12 seconds remain on the official clock.</p></div>
+          <button class="primary" data-go="workspace"><span>Resume paper</span><i data-lucide="chevron-right" aria-hidden="true"></i></button>
+        </article>
+        <div class="paper-list">
+          <article class="paper-row reveal">
+            <div class="col main">
+              <span class="fmt"><i data-lucide="code" aria-hidden="true"></i></span>
+              <div><p class="eyebrow">L1 Coding · open</p><h4>Algorithms I</h4><p class="meta-line"><span><i data-lucide="clock" aria-hidden="true"></i>45 minutes</span><span><i data-lucide="list" aria-hidden="true"></i>3 questions</span><span><i data-lucide="award" aria-hidden="true"></i>35 points</span></p></div>
+            </div>
+            <div class="col"><span class="stamp soft">Open</span></div>
+            <div class="col action"><button class="primary" data-go="workspace"><span>Begin</span><i data-lucide="arrow-right" aria-hidden="true"></i></button></div>
+          </article>
+          <article class="paper-row reveal">
+            <div class="col main">
+              <span class="fmt"><i data-lucide="flag" aria-hidden="true"></i></span>
+              <div><p class="eyebrow">L2 CTF · released</p><h4>Web capture lab</h4><p class="meta-line"><span><i data-lucide="clock" aria-hidden="true"></i>60 minutes</span><span><i data-lucide="list" aria-hidden="true"></i>3 challenges</span><span><i data-lucide="award" aria-hidden="true"></i>100 / 450</span></p></div>
+            </div>
+            <div class="col"><span class="stamp ok">Result</span></div>
+            <div class="col action"><button class="secondary"><span>Read result</span><i data-lucide="chevron-right" aria-hidden="true"></i></button></div>
+          </article>
+          <article class="paper-row reveal">
+            <div class="col main">
+              <span class="fmt quiet"><i data-lucide="code" aria-hidden="true"></i></span>
+              <div><p class="eyebrow">L1 Coding · tomorrow</p><h4>SQL revision</h4><p class="meta-line"><span><i data-lucide="calendar" aria-hidden="true"></i>Opens tomorrow 10:00</span><span><i data-lucide="award" aria-hidden="true"></i>10 points</span></p></div>
+            </div>
+            <div class="col"><span class="stamp">Scheduled</span></div>
+            <div class="col action"><button class="secondary" disabled><span>Closed</span><i data-lucide="lock" aria-hidden="true"></i></button></div>
+          </article>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <div class="screen" data-screen-panel="workspace" hidden>
+    <div class="paper-app">
+      <header class="mast exam">
+        <div><p class="seal"><i data-lucide="feather" aria-hidden="true"></i> SUPNUM</p><p class="small">Java fundamentals / Question 2 of 3</p></div>
+        <div class="clockbox"><span class="small"><i data-lucide="timer" aria-hidden="true"></i>Official time left</span><strong class="clock"><span class="live-dot" aria-hidden="true"></span>38:12</strong></div>
+        <button class="danger"><i data-lucide="send" aria-hidden="true"></i>Submit paper</button>
+      </header>
+      <main class="workspace">
+        <aside class="margin">
+          <p class="eyebrow">Questions</p>
+          <ol class="q-list">
+            <li class="done"><i data-lucide="check-circle" aria-hidden="true"></i>Big-O basics <span>10</span></li>
+            <li class="current"><i data-lucide="circle-dot" aria-hidden="true"></i>Reverse a word <span>10</span></li>
+            <li><i data-lucide="circle" aria-hidden="true"></i>Count vowels <span>15</span></li>
+          </ol>
+          <p class="small save-line"><i data-lucide="save" aria-hidden="true"></i>Saved 11:56 PM. Your draft is kept on the server.</p>
+        </aside>
+        <article class="question">
+          <p class="eyebrow">Question 2 · 10 points</p>
+          <h3>Reverse a word</h3>
+          <p>Print the characters of the given word in reverse order.</p>
+          <div class="io">
+            <div><p class="label"><i data-lucide="arrow-down-to-line" aria-hidden="true"></i>Input</p><p>one lowercase word</p></div>
+            <div><p class="label"><i data-lucide="arrow-up-from-line" aria-hidden="true"></i>Output</p><p>the reversed word</p></div>
+          </div>
+          <div class="example"><p class="label"><i data-lucide="terminal" aria-hidden="true"></i>Example</p><pre>supnum  →  munpus</pre></div>
+        </article>
+        <section class="answer">
+          <div class="answer-head"><p class="eyebrow"><i data-lucide="code" aria-hidden="true"></i>Answer sheet</p><p class="small">Main.java · Java</p></div>
+          <pre class="code"><code>import java.util.*;
+
+public class Main {
+    public static void main(String[] args) {
+        String word = new Scanner(System.in).next();
+        System.out.println(new StringBuilder(word).reverse());
+    }
+}</code></pre>
+          <div class="actions"><button class="secondary"><i data-lucide="flask-conical" aria-hidden="true"></i>Run tests</button><button class="primary"><i data-lucide="save" aria-hidden="true"></i>Save answer</button></div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div class="screen" data-screen-panel="teacher" hidden>
+    <div class="paper-app">
+      <header class="mast">
+        <div><p class="seal"><i data-lucide="feather" aria-hidden="true"></i> SUPNUM</p><p class="small">Teacher register / Demo Teacher</p></div>
+        <nav class="nav">
+          <a class="active" href="#" data-go="teacher"><i data-lucide="layout-dashboard" aria-hidden="true"></i>Dashboard</a>
+          <a href="#"><i data-lucide="file-text" aria-hidden="true"></i>Exams</a>
+          <a href="#"><i data-lucide="inbox" aria-hidden="true"></i>Submissions</a>
+        </nav>
+      </header>
+      <main class="page">
+        <div class="page-head reveal">
+          <div><p class="eyebrow"><i data-lucide="calendar" aria-hidden="true"></i>Thursday, 10 December</p><h3>Teaching dashboard</h3></div>
+          <button class="primary"><i data-lucide="plus" aria-hidden="true"></i>Prepare new exam</button>
+        </div>
+        <section class="today reveal">
+          <p class="label"><i data-lucide="calendar" aria-hidden="true"></i>Today's register</p>
+          <div class="slots">
+            <div class="slot"><time>10:00</time><span>Web capture lab</span><em class="state done"><i data-lucide="check" aria-hidden="true"></i>closed</em></div>
+            <div class="slot current"><time>13:30</time><span>Java fundamentals</span><em class="state live"><span class="live-dot" aria-hidden="true"></span>live</em></div>
+            <div class="slot"><time>Fri 10:00</time><span>SQL revision</span><em class="state">scheduled</em></div>
+          </div>
+        </section>
+        <div class="stats">
+          <div class="stat reveal"><p class="label"><i data-lucide="inbox" aria-hidden="true"></i>To grade</p><strong>2</strong></div>
+          <div class="stat reveal"><p class="label"><i data-lucide="radio" aria-hidden="true"></i>Live now</p><strong>1</strong></div>
+          <div class="stat reveal"><p class="label"><i data-lucide="calendar" aria-hidden="true"></i>Scheduled</p><strong>1</strong></div>
+          <div class="stat reveal"><p class="label"><i data-lucide="file-pen" aria-hidden="true"></i>Drafts</p><strong>1</strong></div>
+        </div>
+        <div class="two-col">
+          <section class="panel reveal"><h4>Grading queue</h4>
+            <table class="ledger"><thead><tr><th>Student</th><th>Exam</th><th>State</th><th></th></tr></thead><tbody>
+              <tr><td>Demo Student</td><td>Java fundamentals</td><td><span class="stamp warn">Submitted</span></td><td><a href="#">Grade <i data-lucide="arrow-right" aria-hidden="true"></i></a></td></tr>
+              <tr><td>Demo Student Two</td><td>Web capture lab</td><td><span class="stamp warn">1 flag</span></td><td><a href="#">Review <i data-lucide="arrow-right" aria-hidden="true"></i></a></td></tr>
+            </tbody></table>
+          </section>
+          <section class="panel reveal"><h4>Live sessions</h4>
+            <div class="live-item"><span><span class="live-dot" aria-hidden="true"></span>Java fundamentals</span><strong>2 active</strong></div>
+            <div class="live-item"><span><span class="live-dot" aria-hidden="true"></span>Web capture lab</span><strong>1 active</strong></div>
+            <p class="small" style="margin-top:14px"><i data-lucide="clock" class="inline-ic" aria-hidden="true"></i>Times shown use the server clock.</p>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+</div>
+<style>
+.paperx{--paper:#FBF8F2;--ink:#1D1A17;--muted:#5A554E;--line:#D8D1C5;--red:#8F2D1F;--redbg:#F7ECE9;--ok:#28533A;--okbg:#EDF4EE;--warn:#7A4A12;--warnbg:#F8F0E2;--code:#1E1C1A;--codefg:#F3EEE7;font:16px/1.6 "Source Serif 4",Georgia,"Times New Roman",serif;color:var(--ink);background:var(--paper);border:1px solid #CFC7B8}
+.paperx *{box-sizing:border-box}
+.paperx :focus-visible{outline:3px solid var(--red);outline-offset:2px}.paperx h2,.paperx h3,.paperx h4,.paperx p{margin:0}
+.paperx .lucide{width:18px;height:18px;stroke-width:1.75;flex:0 0 auto}
+.paperx .proto-top{display:flex;justify-content:space-between;gap:24px;padding:24px 28px;border-bottom:2px solid var(--ink);flex-wrap:wrap}
+.paperx .proto-kicker,.paperx .eyebrow,.paperx .label{font:500 12px/1.2 "DM Sans",system-ui,sans-serif;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.paperx .eyebrow{display:flex;align-items:center;gap:6px}.paperx .eyebrow .lucide{width:14px;height:14px}
+.paperx .proto-name{font-size:40px;line-height:1;letter-spacing:-.03em;margin-bottom:8px}
+.paperx .proto-desc,.paperx .small,.paperx .muted{color:var(--muted);font:15px/1.7 "DM Sans",system-ui,sans-serif}
+.paperx .small .lucide,.paperx .inline-ic{width:14px;height:14px;vertical-align:-2px;margin-right:5px;display:inline-block}
+.paperx .screen-tabs{position:relative;display:flex;gap:0;align-self:flex-start;border:1px solid var(--ink);flex-wrap:wrap}
+.paperx .tab-ink{position:absolute;bottom:-1px;left:0;width:0;height:3px;background:var(--red);z-index:2;transition:left .38s cubic-bezier(.2,.8,.2,1),width .38s cubic-bezier(.2,.8,.2,1)}
+.paperx .screen-tabs button{position:relative;z-index:1;display:inline-flex;align-items:center;gap:7px;background:transparent;border:0;border-right:1px solid var(--ink);padding:11px 14px;font:600 13px/1 "DM Sans",system-ui,sans-serif;color:var(--ink);cursor:pointer;transition:color .25s ease}
+.paperx .screen-tabs button .lucide{width:14px;height:14px}
+.paperx .screen-tabs button:last-child{border-right:0}
+.paperx .screen-tabs button[aria-selected="true"]{color:var(--red)}
+.paperx .screen-tabs button:not([aria-selected="true"]):hover{color:var(--red)}
+.paperx .sheet-auth{display:grid;grid-template-columns:.9fr 1.1fr;min-height:620px}
+.paperx .folio{padding:42px;border-right:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between;gap:28px;background:linear-gradient(180deg,#FCFAF5,#F7F2E8)}
+.paperx .seal{display:flex;align-items:center;gap:9px;font:700 14px/1 "DM Sans",system-ui,sans-serif;letter-spacing:.18em}
+.paperx .seal .lucide{width:19px;height:19px;color:var(--red)}
+.paperx .folio h3{font-size:56px;line-height:.95;letter-spacing:-.04em;margin-bottom:20px}
+.paperx .lede{font-size:20px;line-height:1.7;max-width:22ch}
+.paperx .rule{width:72px;height:2px;background:var(--red);margin:26px 0}
+.paperx .folio-list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.paperx .folio-list li{display:flex;align-items:center;gap:10px;font:500 14px/1.4 "DM Sans",system-ui,sans-serif;color:#3F3A34}
+.paperx .folio-list .lucide{width:17px;height:17px;color:var(--red)}
+.paperx .entry{padding:42px;max-width:560px}
+.paperx .entry h3{font-size:40px;line-height:1.1;letter-spacing:-.03em;margin:6px 0 26px}
+.paperx label{display:block;font:600 14px/1.2 "DM Sans",system-ui,sans-serif;margin:0 0 18px}
+.paperx .field{display:flex;align-items:center;gap:10px;border-bottom:1px solid #8E877B;margin-top:8px;transition:border-color .25s ease}
+.paperx .field .lucide{width:17px;height:17px;color:var(--muted);transition:color .25s ease}
+.paperx .field:focus-within{border-color:var(--red)}
+.paperx .field:focus-within .lucide{color:var(--red)}
+.paperx input{width:100%;padding:12px 0;border:0;background:transparent;font:16px/1.4 "DM Sans",system-ui,sans-serif;color:var(--ink);outline:none}
+.paperx .primary,.paperx .secondary,.paperx .danger{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;font:700 14px/1 "DM Sans",system-ui,sans-serif;cursor:pointer;border:1px solid var(--ink);background:transparent;color:var(--ink);transition:background .25s ease,color .25s ease,transform .15s ease,border-color .25s ease}
+.paperx .primary{background:var(--red);border-color:var(--red);color:#fff}
+.paperx .primary:hover{background:#762318;border-color:#762318}
+.paperx .primary .lucide,.paperx .secondary .lucide{transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+.paperx .primary:hover .lucide,.paperx .secondary:hover .lucide{transform:translateX(3px)}
+.paperx .primary:active,.paperx .secondary:active,.paperx .danger:active{transform:scale(.97)}
+.paperx .danger{color:var(--red);border-color:#D2A9A3;background:#FFFCF8}
+.paperx .danger:hover{background:var(--redbg)}
+.paperx .entry .primary{width:100%;justify-content:space-between;margin-top:8px}
+.paperx .note{margin-top:18px}
+.paperx .mast{display:flex;justify-content:space-between;gap:20px;align-items:end;padding:20px 28px;border-bottom:1px solid var(--line);flex-wrap:wrap;background:#FCFAF5}
+.paperx .mast.exam{align-items:center}
+.paperx .nav{display:flex;gap:20px;flex-wrap:wrap}
+.paperx .nav a{display:inline-flex;align-items:center;gap:6px;font:500 14px/1 "DM Sans",system-ui,sans-serif;color:var(--muted);text-decoration:none;padding-bottom:6px;border-bottom:2px solid transparent;transition:color .25s ease,border-color .25s ease}
+.paperx .nav a .lucide{width:15px;height:15px}
+.paperx .nav a:hover{color:var(--ink)}
+.paperx .nav a.active{color:var(--ink);border-color:var(--red)}
+.paperx .page{padding:28px}
+.paperx .page-head{display:flex;justify-content:space-between;gap:20px;align-items:start;margin-bottom:22px;flex-wrap:wrap}
+.paperx .page-head h3{font-size:44px;line-height:1;letter-spacing:-.03em;margin-top:6px}
+.paperx .stamp{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:1px solid #C9A29D;color:var(--red);font:700 12px/1 "DM Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;background:#FFFCF9}
+.paperx .stamp.hero{transform-origin:50% 50%;padding:8px 13px;box-shadow:2px 2px 0 rgba(143,45,31,.14)}
+.paperx .stamp.soft{color:var(--ink);border-color:var(--ink)}.paperx .stamp.ok{color:var(--ok);border-color:#B7CCBE;background:var(--okbg)}.paperx .stamp.warn{color:var(--warn);border-color:#E2C89D;background:var(--warnbg)}
+.paperx .notice{display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:8px;flex-wrap:wrap}
+.paperx .notice-icon{width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--ink);border-radius:50%;background:#fff;flex:0 0 auto}
+.paperx .notice-icon .lucide{width:20px;height:20px;fill:var(--red);color:var(--red)}
+.paperx .notice-copy{flex:1;min-width:220px}
+.paperx .notice h4,.paperx .paper-row h4{font-size:28px;line-height:1.15;letter-spacing:-.02em;margin:4px 0}
+.paperx .paper-list{position:relative}
+.paperx .paper-row{display:grid;grid-template-columns:minmax(0,1fr) 140px 170px;gap:20px;align-items:center;padding:18px 0;border-bottom:1px solid var(--line);transition:background .3s ease,transform .35s cubic-bezier(.2,.8,.2,1)}
+.paperx .paper-row:hover{background:#FFFDF8;transform:translateX(6px)}
+.paperx .paper-row .col.main{display:flex;align-items:center;gap:16px}
+.paperx .paper-row .action{text-align:right}
+.paperx .fmt{width:46px;height:46px;display:grid;place-items:center;border:1px solid var(--ink);background:#fff;flex:0 0 auto;transition:background .3s ease,color .3s ease}
+.paperx .fmt .lucide{width:20px;height:20px}
+.paperx .fmt.quiet{color:var(--muted);border-color:var(--line)}
+.paperx .paper-row:hover .fmt{background:var(--red);border-color:var(--red);color:#fff}
+.paperx .meta-line{display:flex;gap:16px;flex-wrap:wrap;margin-top:6px;font:13px/1.4 "DM Sans",system-ui,sans-serif;color:var(--muted)}
+.paperx .meta-line span{display:inline-flex;align-items:center;gap:5px}
+.paperx .meta-line .lucide{width:14px;height:14px}
+.paperx .workspace{display:grid;grid-template-columns:260px minmax(0,.95fr) minmax(0,1.05fr);min-height:560px}
+.paperx .margin{padding:28px;border-right:1px solid var(--line);background:#F6F1E8}
+.paperx .q-list{list-style:none;margin:14px 0 20px;padding:0}
+.paperx .q-list li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #DDD5C8;font:500 15px/1.5 "DM Sans",system-ui,sans-serif}
+.paperx .q-list li .lucide{width:17px;height:17px;color:#9C9488}
+.paperx .q-list li span{margin-left:auto;color:var(--muted)}
+.paperx .q-list li.current{color:var(--red);font-weight:700}
+.paperx .q-list li.current .lucide{color:var(--red)}
+.paperx .q-list li.done{color:var(--muted)}
+.paperx .q-list li.done .lucide{color:var(--ok)}
+.paperx .save-line{display:flex;gap:6px;align-items:flex-start}
+.paperx .save-line .lucide{width:14px;height:14px;margin-top:3px;flex:0 0 auto}
+.paperx .question{padding:32px;border-right:1px solid var(--line);position:relative}
+.paperx .question::before{content:"";position:absolute;left:14px;top:32px;bottom:32px;width:2px;background:var(--red);opacity:.32}
+.paperx .question h3{font-size:46px;line-height:1;letter-spacing:-.04em;margin:8px 0 18px}
+.paperx .io{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:24px 0;padding:18px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.paperx .io .label{display:flex;align-items:center;gap:6px}.paperx .io .label .lucide{width:14px;height:14px}
+.paperx .example pre,.paperx .code{background:#F3EEE6;padding:16px;border:1px solid #DDD5C8;overflow:auto}
+.paperx .example pre{font:15px/1.7 "DM Mono",ui-monospace,monospace}
+.paperx .answer{padding:32px;background:#FCFAF6}
+.paperx .answer-head{display:flex;justify-content:space-between;gap:16px;align-items:end;margin-bottom:16px;flex-wrap:wrap}
+.paperx .code{background:var(--code);color:var(--codefg);border-color:var(--code);min-height:290px;margin:0;font:14px/1.75 "DM Mono",ui-monospace,monospace}
+.paperx .actions{display:flex;gap:10px;justify-content:flex-end;margin-top:16px}
+.paperx .clockbox{text-align:right}
+.paperx .clockbox .small{display:flex;align-items:center;justify-content:flex-end;gap:5px}
+.paperx .clockbox .small .lucide{width:14px;height:14px}
+.paperx .clock{display:flex;align-items:center;gap:10px;justify-content:flex-end;font:500 44px/1 "DM Mono",ui-monospace,monospace;letter-spacing:-.04em;margin-top:4px}
+.paperx .live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--red);animation:paper-pulse 2.2s ease-in-out infinite;flex:0 0 auto}
+.paperx .today{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);padding:14px 0 16px;margin-bottom:20px}
+.paperx .today .label{display:flex;align-items:center;gap:6px;margin-bottom:10px}.paperx .today .label .lucide{width:14px;height:14px}
+.paperx .slots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.paperx .slot{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;font:14px/1.4 "DM Sans",system-ui,sans-serif;padding-left:12px;border-left:2px solid var(--line);transition:border-color .3s ease}
+.paperx .slot.current{border-color:var(--red)}
+.paperx .slot time{font:600 12px/1.4 "DM Mono",ui-monospace,monospace;color:var(--muted);min-width:52px}
+.paperx .slot span{font-weight:600}
+.paperx .state{display:inline-flex;align-items:center;gap:4px;font:600 11px/1 "DM Sans",system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-left:auto}
+.paperx .state .lucide{width:12px;height:12px}
+.paperx .state.done{color:var(--ok)}.paperx .state.live{color:var(--red)}.paperx .state.live .live-dot{width:6px;height:6px}
+.paperx .stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:24px}
+.paperx .stat{padding:18px 18px 18px 0;border-right:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.paperx .stat:hover{transform:translateY(-3px)}
+.paperx .stat:last-child{border-right:0}
+.paperx .stat .label{display:flex;align-items:center;gap:6px;margin-bottom:8px}.paperx .stat .label .lucide{width:14px;height:14px}
+.paperx .stat strong{font-size:42px;line-height:1}
+.paperx .two-col{display:grid;grid-template-columns:1.3fr .7fr;gap:28px}
+.paperx .panel h4{font-size:28px;margin-bottom:12px}
+.paperx .ledger{width:100%;border-collapse:collapse;font:15px/1.5 "DM Sans",system-ui,sans-serif}
+.paperx .ledger th,.paperx .ledger td{padding:12px 0;border-bottom:1px solid var(--line);text-align:left}
+.paperx .ledger th{color:var(--muted);font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.paperx .ledger a{display:inline-flex;align-items:center;gap:4px;color:var(--red);text-decoration:none;font-weight:700}
+.paperx .ledger a .lucide{width:14px;height:14px;transition:transform .25s ease}
+.paperx .ledger a:hover .lucide{transform:translateX(3px)}
+.paperx .live-item{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font:15px/1.5 "DM Sans",system-ui,sans-serif}
+.paperx .live-item span{display:inline-flex;align-items:center;gap:8px}
+.paperx .live-item .live-dot{width:6px;height:6px}
+.paperx .live-item:last-of-type{border-bottom:0}
+@keyframes paper-pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.72)}}
+@keyframes paper-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.paperx .rule{transform-origin:left center;animation:paper-draw .7s cubic-bezier(.2,.8,.2,1) both}
+@media (prefers-reduced-motion:reduce){
+  .paperx *,.paperx *::before,.paperx *::after{animation:none!important;transition:none!important}
+}
+@media (max-width:980px){
+  .paperx .sheet-auth,.paperx .workspace,.paperx .stats,.paperx .two-col,.paperx .paper-row,.paperx .io,.paperx .slots{grid-template-columns:1fr}
+  .paperx .folio,.paperx .question,.paperx .margin{border-right:0;border-bottom:1px solid var(--line)}
+  .paperx .paper-row .action{text-align:left}
+  .paperx .folio h3{font-size:46px}
+  .paperx .stat{border-right:0;border-bottom:1px solid var(--line);padding-left:0}
+  .paperx .stat:last-child{border-bottom:0}
+  .paperx .tab-ink{display:none}
+  .paperx .screen-tabs button[aria-selected="true"]{background:var(--redbg);box-shadow:inset 0 -3px 0 var(--red)}
+  .paperx .screen-tabs button[aria-selected="true"] .lucide{color:var(--red)}
+}
+</style>
+<script src="/prototypes/assets/lucide.min.js"></script>
+<script src="/prototypes/assets/motion.min.js"></script>
+<script>
+(()=>{const root=document.getElementById('p2'); if(!root || root.dataset.ready) return; root.dataset.ready='1';
+const tabs=[...root.querySelectorAll('[data-screen]')];
+const panels=[...root.querySelectorAll('[data-screen-panel]')];
+const ink=root.querySelector('.tab-ink');
+const M=window.Motion;
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const narrow=()=>window.matchMedia('(max-width: 980px)').matches;
+const ease=[.2,.8,.2,1];
+try{window.lucide?.createIcons({attrs:{'aria-hidden':'true'}})}catch(e){}
+function moveInk(tab){
+  if(!ink||!tab) return;
+  if(narrow()){ink.style.width='0px';return;}
+  ink.style.left=tab.offsetLeft+'px';
+  ink.style.width=tab.offsetWidth+'px';
+}
+function enter(panel){
+  if(!panel) return;
+  if(M&&!reduce){
+    M.animate(panel,{opacity:[0,1],y:[8,0]},{duration:.34,ease});
+    const items=panel.querySelectorAll('.reveal');
+    if(items.length) M.animate(items,{opacity:[0,1],y:[14,0]},{duration:.5,delay:M.stagger(.055),ease});
+    const stamp=panel.querySelector('.stamp.hero');
+    if(stamp) M.animate(stamp,{opacity:[0,1],scale:[1.2,1],rotate:[-5,0]},{duration:.55,delay:.12,ease});
+  }
+}
+function show(name){
+  tabs.forEach(t=>t.setAttribute('aria-selected',String(t.dataset.screen===name)));
+  panels.forEach(p=>p.hidden=p.dataset.screenPanel!==name);
+  const tab=tabs.find(t=>t.dataset.screen===name);
+  const panel=panels.find(p=>p.dataset.screenPanel===name);
+  moveInk(tab);
+  enter(panel);
+}
+tabs.forEach(t=>t.addEventListener('click',()=>show(t.dataset.screen)));
+root.querySelectorAll('[data-go]').forEach(a=>a.addEventListener('click',e=>{const n=a.dataset.go;if(n){e.preventDefault();show(n);}}));
+const active=()=>tabs.find(t=>t.getAttribute('aria-selected')==='true');
+if(document.fonts&&document.fonts.ready) document.fonts.ready.then(()=>moveInk(active()));
+window.addEventListener('resize',()=>moveInk(active()));
+requestAnimationFrame(()=>moveInk(active()));
+enter(panels.find(p=>!p.hidden));
+})();
+</script>
+</div>

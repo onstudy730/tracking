@@ -1,0 +1,5 @@
+ALTER TABLE `user`
+    ADD COLUMN `active` BOOLEAN NOT NULL DEFAULT TRUE,
+    ADD COLUMN `last_sign_in_at` DATETIME(6) NULL,
+    ADD COLUMN `password_change_required` BOOLEAN NOT NULL DEFAULT FALSE,
+    ADD COLUMN `session_version` BIGINT NOT NULL DEFAULT 0;
